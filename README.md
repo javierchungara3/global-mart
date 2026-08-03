@@ -71,3 +71,6 @@ Proyecto serio de e-commerce orientado a compras y ventas internacionales segura
 ---
 
 ## 📁 Estructura Flutter (preparada)
+
+VITE_SUPABASE_URL=https://vxkzcewdbsmbwoxbandv.supabase.co
+VITE_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ4a3pjZXdkYnNtYndveGJhbmR2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUzNjE4ODksImV4cCI6MjEwMDkzNzg4OX0.7NkW6BLVg9xcDZK2YxywFV9R1h-88i-6hvCoGCD-oGw
